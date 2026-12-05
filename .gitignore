@@ -1,0 +1,23 @@
+# Build artifacts
+.theos/
+packages/
+build/
+_
+
+# macOS
+.DS_Store
+._*
+
+# Xcode
+**/DerivedData/
+**/xcuserdata/
+**/*.xcworkspace/xcuserdata/
+*.xcuserstate
+build/
+
+# Logs / temp
+*.log
+*.swp
+*.orig
+*.rej
+*.bak

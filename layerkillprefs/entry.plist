@@ -1,0 +1,10 @@
+{
+    entry = {
+        bundle = "LayerKillPrefs";
+        cell = PSLinkCell;
+        detail = LKRootListController;
+        icon = "icon.png";
+        isController = 1;
+        label = "LayerKill";
+    };
+}

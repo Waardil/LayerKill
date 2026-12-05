@@ -1,0 +1,25 @@
+{
+    items = (
+        { cell = PSGroupCell; label = "LayerKill  —  custom Flex-style layer surgery."; footerText = "Gestures (inside any allowed app):\n • Two-finger long-press (0.3s): show an action sheet for the view at your fingers (Remove / Send to Last / Hide / Close App / Hierarchy).\n • Two-finger triple tap: open the full ancestor hierarchy of the hit point; tap any row to Remove / Send to Last / Hide / Close App.\n • Three-finger single tap: undo the last action."; },
+
+        { cell = PSSwitchCell; label = "Enable LayerKill"; key = "enabled"; default = 1; defaults = "com.wardil.layerkill"; PostNotification = "com.wardil.layerkill/prefs-changed"; },
+        { cell = PSSwitchCell; label = "Haptic feedback on fire"; key = "haptics"; default = 1; defaults = "com.wardil.layerkill"; PostNotification = "com.wardil.layerkill/prefs-changed"; },
+        { cell = PSSwitchCell; label = "Enable 3-finger tap undo"; key = "undoEnabled"; default = 1; defaults = "com.wardil.layerkill"; PostNotification = "com.wardil.layerkill/prefs-changed"; },
+        { cell = PSSwitchCell; label = "Enable hierarchy browser (2-finger triple tap)"; key = "hierarchyEnabled"; default = 1; defaults = "com.wardil.layerkill"; PostNotification = "com.wardil.layerkill/prefs-changed"; },
+
+        { cell = PSGroupCell; label = "Press duration (seconds)"; },
+        { cell = PSEditTextCell; label = "Seconds"; key = "minPressDuration"; default = "0.3"; defaults = "com.wardil.layerkill"; keyboard = decimalPad; PostNotification = "com.wardil.layerkill/prefs-changed"; },
+
+        { cell = PSGroupCell; label = "Apps"; footerText = "The list is fetched automatically from the device. Toggle the apps where LayerKill should be active. If NO app is enabled here, the raw bundle list below is used instead; if THAT is also blank, every UIKit app is affected."; },
+        { cell = PSLinkCell; label = "Choose apps…"; detail = "LKAppsListController"; isController = 1; },
+
+        { cell = PSGroupCell; label = "Advanced  —  raw bundle allowlist"; footerText = "Comma-separated bundle IDs. Blank falls back to the picker above, or to every UIKit app if the picker is also empty."; },
+        { cell = PSEditTextCell; label = "Bundles"; key = "bundleAllowlistRaw"; default = ""; defaults = "com.wardil.layerkill"; PostNotification = "com.wardil.layerkill/prefs-changed"; },
+
+        { cell = PSGroupCell; label = "Class filter"; footerText = "Comma-separated substrings. The target view's class name must contain ONE of these. Blank = any class. Example: UIScrollView, UITextView, UICollectionView"; },
+        { cell = PSEditTextCell; label = "Classes"; key = "classBlocklistRaw"; default = ""; defaults = "com.wardil.layerkill"; PostNotification = "com.wardil.layerkill/prefs-changed"; },
+
+        { cell = PSGroupCell; label = "About"; footerText = "LayerKill 0.0.4  —  by Wardil"; }
+    );
+    title = "LayerKill";
+}

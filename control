@@ -1,0 +1,9 @@
+Package: com.wardil.layerkill
+Name: LayerKill
+Version: 0.0.4
+Architecture: iphoneos-arm
+Description: Two-finger long-press (0.3s) to remove / send-to-back / hide any UIView, UIScrollView, UITextView, UIViewController root view etc. under your fingers. Three-finger tap undoes. Flex-style custom layer surgery.
+Maintainer: Wardil <aiwin.s@protectt.ai>
+Author: Wardil
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader

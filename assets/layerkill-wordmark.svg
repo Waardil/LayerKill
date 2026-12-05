@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+    <linearGradient id="slash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCA5A5"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="word" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="1200" rx="140" fill="url(#bg)"/>
+
+  <!-- Icon on top -->
+  <g transform="translate(260, 100) scale(0.66)">
+    <g transform="translate(190, 280)">
+      <rect x="90" y="0"   width="540" height="130" rx="22" fill="url(#g1)"/>
+      <rect x="45" y="150" width="540" height="130" rx="22" fill="url(#g2)"/>
+      <rect x="0"  y="300" width="540" height="130" rx="22" fill="url(#g3)"/>
+    </g>
+    <rect x="80" y="325" width="870" height="46" rx="23" fill="url(#slash)"
+          transform="rotate(-18 512 348)"/>
+    <g transform="translate(705, 245) rotate(-18)">
+      <rect x="0" y="0" width="150" height="46" rx="14" fill="url(#g1)" opacity="0.9"/>
+    </g>
+  </g>
+
+  <!-- Wordmark below -->
+  <g text-anchor="middle">
+    <text x="600" y="930"
+          font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif"
+          font-size="180" font-weight="800" fill="url(#word)"
+          letter-spacing="-4">LayerKill</text>
+    <text x="600" y="1030"
+          font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif"
+          font-size="54" font-weight="500" fill="#94A3B8"
+          letter-spacing="14">BY  WARDIL</text>
+    <rect x="570" y="1080" width="60" height="7" rx="4" fill="url(#slash)"/>
+  </g>
+</svg>

@@ -116,6 +116,6 @@ Open [`demo/LayerKillDemo.xcodeproj`](demo/LayerKillDemo.xcodeproj), pick your t
 
 ## Credits
 
-Built by **[Wardil](https://github.com/aiwin-siby)** (Aiwin Siby) at Protectt.ai.
+Built by **[Wardil](https://github.com/aiwin-siby)** (Aiwin Siby)
 
 Released under the [MIT License](LICENSE). Use only on devices and apps you own or are authorized to test.

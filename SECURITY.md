@@ -8,7 +8,7 @@ Please use **[GitHub Security Advisories](https://github.com/aiwin-siby/LayerKil
 
 Do **not** file a public issue or discuss the vulnerability in public before the fix ships.
 
-If GitHub Security Advisories is not accessible to you, email **aiwin.s@protectt.ai** with `[LayerKill security]` in the subject line and a PGP-encrypted body if possible.
+If GitHub Security Advisories is not accessible to you, email **aiwinsiby02@gmail.com** with `[LayerKill security]` in the subject line and a PGP-encrypted body if possible.
 
 ## Scope
 

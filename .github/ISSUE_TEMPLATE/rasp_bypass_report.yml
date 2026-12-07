@@ -1,0 +1,59 @@
+name: 🚨 RASP bypass report
+description: You used LayerKill against a RASP product (in an authorized test) and here's what you learned.
+title: "[RASP] <vendor or product>"
+labels: ["rasp-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > **Do NOT name a vendor or product in a way that identifies a specific customer deployment without that customer's written permission.**
+        > Generic reports about RASP SDKs or shipping RASP UI patterns are welcome and useful. Reports tied to a named bank / fintech / gov app are not.
+        > When in doubt, email the maintainer via [SECURITY.md](../../SECURITY.md) instead.
+  - type: input
+    id: category
+    attributes:
+      label: RASP category
+      description: What kind of detection fired the popup you killed? (jailbreak, SSL pinning, screen recording, debugger, root…)
+      placeholder: "jailbreak detection"
+    validations:
+      required: true
+  - type: dropdown
+    id: ui-shape
+    attributes:
+      label: UI shape of the response
+      options:
+        - UIAlertController (system alert)
+        - Custom modal view controller
+        - Full-screen overlay
+        - Toast / banner
+        - Blur + centered card
+        - Other (describe below)
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome after LayerKill removed the UI
+      options:
+        - App stayed fully functional (classic pop-up-only defense)
+        - App still ran but API calls were rejected server-side
+        - App killed itself shortly after
+        - Process exited immediately (good RASP)
+        - Something else (describe below)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything else worth knowing. Please keep it vendor-generic unless you have written authorization.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Authorization
+      options:
+        - label: The device and app I tested against were mine or I had written authorization to test them.
+          required: true
+        - label: I have not identified a specific customer deployment without that customer's permission.
+          required: true

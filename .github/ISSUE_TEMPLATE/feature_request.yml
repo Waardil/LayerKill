@@ -1,0 +1,40 @@
+name: ✨ Feature request
+description: Suggest a new gesture, action, setting, or any other LayerKill feature.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Please describe the feature and the use case it unlocks.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do that LayerKill doesn't let you do today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How would you like it to work? Gestures, settings, action-sheet entries, etc.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any other way to solve this, or any similar feature in Flex / Reveal / Lookin?
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Tweak itself (Tweak.x)
+        - Preferences UI (layerkillprefs)
+        - Build / packaging (build.sh)
+        - Demo app (demo/)
+        - Documentation
+    validations:
+      required: true

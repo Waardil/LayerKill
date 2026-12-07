@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/aiwin-siby/LayerKill/discussions
+    about: Questions, ideas, show-and-tell — anything that isn't a bug or feature request.
+  - name: 🛡️ Security (private)
+    url: https://github.com/aiwin-siby/LayerKill/security/advisories/new
+    about: Report a security issue privately via GitHub Security Advisories. Do NOT file a public issue.
+  - name: 🌐 Protectt.ai
+    url: https://protectt.ai
+    about: Enterprise RASP evaluation and red-team engagements.

@@ -39,12 +39,9 @@
 
 ---
 
-> [!WARNING]
-> **For authorized red-team / RASP evaluation only.** LayerKill is a research tool. Use only on devices and apps you own or are explicitly authorized to test. Removing a vendor's security UI from a production app you do not own is almost certainly a violation of the app's terms of service and likely illegal in your jurisdiction. Don't be the person I have to subpoena.
 
 ## 💡 Why
 
-A lot of mobile RASP products respond to jailbreak / SSL-pinning-bypass / screen-recording / debugger detection by presenting a **modal** and waiting for the user to tap *Close*.
 
 If the user **is** the attacker, that modal has a lifespan measured in half-seconds.
 
